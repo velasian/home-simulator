@@ -1,0 +1,9 @@
+node_modules/
+web/dist/
+.vercel/
+*.blend1
+__pycache__/
+*.pyc
+blender/catalog_preview*.png
+.DS_Store
+Thumbs.db
